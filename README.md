@@ -12,6 +12,7 @@ All the DSA topics that I have learnt!
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/shiwani08/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/shiwani08/DSA/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/shiwani08/DSA/tree/master/0128-longest-consecutive-sequence) |
+| [0169-majority-element](https://github.com/shiwani08/DSA/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/shiwani08/DSA/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/shiwani08/DSA/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/shiwani08/DSA/tree/master/0287-find-the-duplicate-number) |
@@ -108,6 +109,7 @@ All the DSA topics that I have learnt!
 | [0018-4sum](https://github.com/shiwani08/DSA/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/shiwani08/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/shiwani08/DSA/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/shiwani08/DSA/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/shiwani08/DSA/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/shiwani08/DSA/tree/master/0268-missing-number) |
 | [1331-rank-transform-of-an-array](https://github.com/shiwani08/DSA/tree/master/1331-rank-transform-of-an-array) |
@@ -131,6 +133,7 @@ All the DSA topics that I have learnt!
 | ------- |
 | [0001-two-sum](https://github.com/shiwani08/DSA/tree/master/0001-two-sum) |
 | [0128-longest-consecutive-sequence](https://github.com/shiwani08/DSA/tree/master/0128-longest-consecutive-sequence) |
+| [0169-majority-element](https://github.com/shiwani08/DSA/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/shiwani08/DSA/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/shiwani08/DSA/tree/master/0268-missing-number) |
 | [1331-rank-transform-of-an-array](https://github.com/shiwani08/DSA/tree/master/1331-rank-transform-of-an-array) |
@@ -163,6 +166,7 @@ All the DSA topics that I have learnt!
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/shiwani08/DSA/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/shiwani08/DSA/tree/master/0229-majority-element-ii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/shiwani08/DSA/tree/master/3312-sorted-gcd-pair-queries) |
 ## Enumeration
@@ -203,4 +207,12 @@ All the DSA topics that I have learnt!
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/shiwani08/DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/shiwani08/DSA/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/shiwani08/DSA/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
