@@ -10,7 +10,7 @@ public class Solution extends VersionControl {
         return 1;
 
         while (lower < upper) {
-            mid = (lower + upper) >>> 1;
+            mid = lower + (upper - lower) / 2;
             if (isBadVersion(mid) == true)
             upper = mid;
 
