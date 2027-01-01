@@ -37,6 +37,7 @@ All the DSA topics that I have learnt!
 | [0074-search-a-2d-matrix](https://github.com/shiwani08/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/shiwani08/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0268-missing-number](https://github.com/shiwani08/DSA/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/shiwani08/DSA/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/shiwani08/DSA/tree/master/0287-find-the-duplicate-number) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/shiwani08/DSA/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3312-sorted-gcd-pair-queries](https://github.com/shiwani08/DSA/tree/master/3312-sorted-gcd-pair-queries) |
@@ -215,4 +216,8 @@ All the DSA topics that I have learnt!
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/shiwani08/DSA/tree/master/0169-majority-element) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/shiwani08/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
